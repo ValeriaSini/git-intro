@@ -1,1 +1,1 @@
-Change from feature branch - conflict
+Change from main and feature branch
